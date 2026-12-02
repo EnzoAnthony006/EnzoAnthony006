@@ -31,7 +31,7 @@ flowchart LR
     F --> G["SSE no navegador (quase em tempo real)"]
 ```
 
-- **Arquitetura hexagonal com DDD**, com o domínio isolado de framework
+- **Arquitetura hexagonal com princípios de DDD**, com o domínio isolado de framework
 - **Kafka** para processar XP e conquistas de forma assíncrona, sem travar a API
 - **Redis** (cache e ranking em sorted set) e **WebFlux/SSE** para atualização contínua
 - **OAuth2 + Keycloak**, com cada usuário acessando apenas os próprios dados
@@ -62,14 +62,16 @@ flowchart LR
 | Área | Tecnologias |
 | --- | --- |
 | Backend | Java 17/21, Spring Boot 3/4, Spring Security, JPA, WebFlux, Maven |
-| Dados e mensageria | PostgreSQL, MySQL, Redis, Flyway, Kafka, RabbitMQ |
+| Dados e mensageria | SQL, PostgreSQL, MySQL, Redis, Flyway, Kafka, RabbitMQ |
 | Segurança | OAuth2, Keycloak, JWT, Resilience4j |
 | Testes e DevOps | JUnit 5, Mockito, Testcontainers, Docker Compose, GitHub Actions, OpenTelemetry (Jaeger) |
 | Cloud | AWS (EC2, S3, RDS, VPC, IAM), Google Cloud, fundamentos de Kubernetes |
 
-## 📚 Estudando agora
+## 📚 Estudos
 
-gRPC e protocolos entre microsserviços · Outbox pattern · Kubernetes na prática · AWS Lambda · Logs com Loki
+**A aplicar nos próximos projetos:** gRPC · Outbox pattern · API Gateway · contratos de API (OpenAPI) · logs com Loki
+
+**Agora:** Kubernetes na prática · AWS Lambda
 
 ## 🏆 Certificações
 
